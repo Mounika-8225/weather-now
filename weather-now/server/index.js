@@ -1,0 +1,10 @@
+const express = require('express');
+const cors = require('cors');
+const dotenv = require('dotenv');
+dotenv.config();
+const app = express();
+app.use(cors());
+app.use(express.json());
+const weatherRouter = require('./routes/weather');
+app.use('/api/weather', weatherRouter);
+app.listen(PORT, () = running on ${PORT}`));
